@@ -35,7 +35,7 @@
 | **Gumroad** | **$29 One-Time** (Setup.exe + Portable ZIP) | [docuforgehq.gumroad.com/l/zoomcast](https://docuforgehq.gumroad.com/l/zoomcast) |
 | **itch.io** | **$29 One-Time** (Setup.exe + Portable ZIP) | [docuforge.itch.io/zoomcast](https://docuforge.itch.io/zoomcast) |
 | **Whop** | **$29 One-Time** + **40% Affiliate Program** | [whop.com/docuforge-studio/zoomcast](https://whop.com/docuforge-studio/zoomcast/) |
-| **Microsoft Store** | **ZoomCast Studio** (`9N29555PC2BQ`) | [apps.microsoft.com/detail/9N29555PC2BQ](https://apps.microsoft.com/detail/9N29555PC2BQ) |
+| **Microsoft Store** | **ZoomCast Studio (LIVE — Free Trial, Zero SmartScreen)** | [apps.microsoft.com/detail/9N29555PC2BQ](https://apps.microsoft.com/detail/9N29555PC2BQ) |
 
 ### Save $19 — Creator Bundle (ClipCut Pro + ZoomCast = **$49 Once**)
 
